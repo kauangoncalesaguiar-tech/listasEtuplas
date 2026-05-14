@@ -33,9 +33,18 @@ const compras = ['Pão de Queijo 200g', 24.99, 98];
 //console.log ('O', compras[0], 'ficou ', compras[1], 'e há no estoque ', compras [2], 'restantes');
 
 
-const cartaz = [
-    ['Transformers', '2009', 'Ação / Ficção cientifica']
-    ['Kill Bill', '2003', 'Ação/Aventura']
-    ['Avatar', '2009', 'Ação / Aventura']
+//const cartaz = [
+//    ['Transformers', '2009', 'Ação / Ficção cientifica'],
+//    ['Kill Bill', '2003', 'Ação/Aventura'],
+//    ['Avatar', '2009', 'Ação / Aventura'],
+//];
+
+let cartaz = [
+    ['Transformers', '2009', 'Ação / Ficção cientifica'],
+    ['Kill Bill', '2003', 'Ação/Aventura'],
+    ['Avatar', '2009', 'Ação / Aventura'],
 ];
-console.log (cartaz[0] [0]);
+
+console.log ('Primeiro filme', cartaz[0]);
+console.log ('Segundo filme', cartaz[1]);
+console.log ('Terceiro filme', cartaz[2]);
